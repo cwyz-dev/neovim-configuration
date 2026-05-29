@@ -1,0 +1,1 @@
+--vim.g.tree_sitter_cli_executable = "sh -c 'distrobox enter -n treesitter-build -- tree-sitter'"
