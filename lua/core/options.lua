@@ -1,3 +1,4 @@
+vim.opt.background = "dark"
 vim.opt.backup = false
 vim.opt.writebackup = false
 
@@ -14,13 +15,13 @@ vim.opt.swapfile = false
 vim.opt.synmaxcol = 150
 vim.opt.termguicolors = true
 
-vim.opt.updatetime = 300
-vim.opt.timeoutlen = 500
+vim.opt.updatetime = 250
+vim.opt.timeoutlen = 400
 
 -- Python/Ruby/Node/Perl provider disable (not in this container)
-vim.g.loaded_python3_provider = 0
+--vim.g.loaded_python3_provider = 0
 vim.g.loaded_ruby_provider = 0
-vim.g.loaded_node_provider = 0
+--vim.g.loaded_node_provider = 0
 vim.g.loaded_perl_provider = 0
 
 -- No automatic comment insersion
